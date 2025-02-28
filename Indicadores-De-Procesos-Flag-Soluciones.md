@@ -7,14 +7,14 @@ La empresa enfrenta una necesidad crítica de mejorar la visibilidad y el contro
 ### Descripción.
 El proyecto se centra en la implementación de un sistema que registre y analice el tiempo que los consultores invierten en las consultas de los clientes durante un periodo definido. El sistema generará indicadores clave, como la rentabilidad, operatividad, y facturación, permitiendo una mejor gestión y optimización de recursos. Este proyecto abordará, durante el semestre actual, la definición de los requerimientos, el diseño de la base de datos, el servidor, la selección de lenguajes de programación, el prototipado, y la definición de la metodología a seguir.
 
-# ALCANCE
+## ALCANCE
 El proyecto abarca la recopilación y registro de los tiempos invertidos por cada consultor en las consultas de los clientes durante un periodo definido. Con esta información, se generarán cálculos para obtener indicadores de rentabilidad, operatividad, factorización y facturación, los cuales permitirán una mejor gestión y optimización de los recursos y servicios ofrecidos por la organización.
 Para este semestre	se definirán los requerimientos, el diseño de la base de datos, el servidor. Se definirán los lenguajes de programación, prototipados y se definirá la metodología 
 
-# OBJETIVO GENERAL. 
+## OBJETIVO GENERAL. 
 Desarrollar una aplicación web que permita generar indicadores precisos sobre la rentabilidad, operatividad, y facturación, optimizando los procesos de atención al cliente y facilitando la toma de decisiones estratégicas, utilizando herramientas como Python, Django, Pandas, y una base de datos MySQL.
 
-# OBJETIVOS ESPECÍFICOS.
+## OBJETIVOS ESPECÍFICOS.
 ●	Definir los requerimientos funcionales y no funcionales del sistema, incluyendo los indicadores clave de rentabilidad, operatividad, y 
         facturación.
 
