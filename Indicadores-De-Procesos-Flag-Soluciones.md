@@ -1,4 +1,11 @@
-# DESCRIPCIÓN DEL PROBLEMA INTERÉS O NECESIDAD – PIN.
+# TÍTULO TENTATIVO DEL PROYECTO:    Indicadores   De Procesos Flag Soluciones
+
+NOMBRE DE LA EMPRESA: Flag Soluciones S.A.S   
+DIRECCIÓN: Cra. 42 #3 Sur 81 Torre 1 Piso 15, El Poblado, Medellín, El Poblado,   Medellín,   
+CONTACTO: 604 4446609 - Lenny Restrepo Vélez
+
+
+## DESCRIPCIÓN DEL PROBLEMA INTERÉS O NECESIDAD – PIN.
 Existe la necesidad de mejorar la visibilidad y control sobre el tiempo que los colaboradores dedican a atender las solicitudes de los clientes. Actualmente, no se cuenta con un sistema que registre, analice y genere indicadores precisos sobre la rentabilidad, operatividad y facturación, lo que impide a la organización tomar decisiones informadas para optimizar sus procesos.
 
 ## Identificación breve y puntual del PIN.
